@@ -50,7 +50,7 @@ itsm 进入第三阶段，通过使用pipeline作为流程引擎，实现单据�
 4、流程服务必须跟整个体系配合使用。
 
 开源产品链接  
-流程服务：https://github.com/TencentBlueKing/bk-itsm
-PaaS平台：https://github.com/Tencent/bk-PaaS  
-配置平台：https://github.com/Tencent/bk-cmdb  
-容器管理平台：https://github.com/Tencent/bk-bcs  
+* 流程服务：https://github.com/TencentBlueKing/bk-itsm
+* PaaS平台：https://github.com/Tencent/bk-PaaS  
+* 配置平台：https://github.com/Tencent/bk-cmdb
+* 容器管理平台：https://github.com/Tencent/bk-bcs  
